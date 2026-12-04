@@ -15,7 +15,16 @@
 ## Sponsors
 
 <p align="center">
-    <a href="https://coderabbit.link/ryoppippi"><picture><source media="(prefers-color-scheme: dark)" srcset="./coderabbit-logo-dark.svg"><img src="./coderabbit-logo.svg" alt="CodeRabbit" width="140"></picture></a>
-    &nbsp;&nbsp;
-    <a href="https://blacksmith.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="./blacksmith-logo-dark.svg"><img src="./blacksmith-logo.svg" alt="CI powered by Blacksmith" width="140"></picture></a>
+    <a href="https://github.com/sponsors/ryoppippi">
+        <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.dark.svg">
+            <img src="https://raw.githubusercontent.com/x-ryoppippi/.github/main/sponsors/sponsors.svg" alt="Sponsors">
+        </picture>
+    </a>
+</p>
+
+<p align="center">
+    <a href="https://coderabbit.link/ryoppippi">CodeRabbit</a> ·
+    <a href="https://blacksmith.sh">Blacksmith</a> ·
+    <a href="https://github.com/sponsors/ryoppippi">Sponsor ryoppippi</a>
 </p>
